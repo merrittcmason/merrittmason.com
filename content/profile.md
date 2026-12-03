@@ -36,7 +36,7 @@ Resume profile line:
 | Computer Science BSc | The University of Alabama | Tuscaloosa, AL | 08/2022 – 05/2026 |
 | IT Computer Programming and Development AAS | Rowan-Cabarrus Community College | Salisbury, NC | 01/2024 – 05/2026 |
 
-## Professional experience (site shows only Coretek 360 + AVERASE; lifeguard roles kept here for the record)
+## Professional experience (site shows only AVERASE; lifeguard roles kept here for the record)
 
 **J.F. Hurley YMCA** — Lifeguard Instructor / Lifeguard — Salisbury, NC — 11/2023 – present
 - Train and certify new lifeguards in CPR, first aid, water rescues, emergency response, and emergency oxygen usage.
@@ -149,8 +149,5 @@ Old routes: `/` (About), `/projects`, `/contact`. Vercel Analytics was installed
 
 ## Update 2026-10-25: current work (from Merritt, verbatim-ish)
 
-- **Product Engineer at Coretek 360** (Concord, NC). ITAD company: data destruction to NIST 800-88, asset recovery, data center decommissioning. Start date: TBD.
-- **Founder of AVERASE** (averase.com, app.averase.com, docs.averase.com), under MAESON Technologies. NIST + R2 compliant data-wiping and IT asset inventory platform. Rails app on a Jumpstart Pro template. Boots from ISO, hardware fingerprinting and tests, per-drive wipes, signed certificates, hotswap edition, inventory grid, API keys/integrations. Pricing: $0.75/wipe PAYG, $60–75/user/mo subscriptions. Coretek 360 is a customer.
-- **Built coretek360.com** (Next.js).
+- **Founder of AVERASE** (averase.com, app.averase.com, docs.averase.com), under MAESON Technologies. NIST + R2 compliant data-wiping and IT asset inventory platform. Rails app on a Jumpstart Pro template. Boots from ISO, hardware fingerprinting and tests, per-drive wipes, signed certificates, hotswap edition, inventory grid, API keys/integrations. Pricing: $0.75/wipe PAYG, $60–75/user/mo subscriptions.
 - **Built habitatrowan.org** (nonprofit, Habitat for Humanity of Rowan County). Site blocks bots, stack unknown.
-- At Coretek 360: shared workspace environment (Cloudflare OS); trained and self-hosted vision + multi-function LLMs; built the CRM; marketing campaigns; AI automation and workflows; ID badge generation service; custom email signatures with tracking.

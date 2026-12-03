@@ -7,7 +7,6 @@ const layout: Record<string, string> = {
   products: "md:col-start-1 md:col-end-6 md:row-start-1 md:row-end-4 z-10",
   ai: "md:col-start-5 md:col-end-9 md:row-start-1 md:row-end-3 z-20 md:-mt-3",
   web: "md:col-start-9 md:col-end-13 md:row-start-1 md:row-end-4 z-10",
-  tools: "md:col-start-2 md:col-end-6 md:row-start-2 md:row-end-4 z-30",
   software: "md:col-start-5 md:col-end-9 md:row-start-2 md:row-end-4 z-40 md:mt-4",
 };
 

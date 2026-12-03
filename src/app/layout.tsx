@@ -11,7 +11,7 @@ const syncopate = Syncopate({ variable: "--font-syncopate", subsets: ["latin"], 
 const SITE_URL = "https://www.merrittmason.com";
 const SEO_TITLE = `${site.name} | ${site.role}, ${site.location}`;
 const SEO_DESCRIPTION =
-  "Merritt Mason is a software developer and Product Engineer in Charlotte, NC. Product Engineer at Coretek 360 and founder of AVERASE, a NIST 800-88 compliant data-wiping and IT asset inventory platform.";
+  "Merritt Mason is a software developer and Product Engineer in Charlotte, NC. Founder of AVERASE, a NIST 800-88 compliant data-wiping and IT asset inventory platform.";
 
 export const viewport: Viewport = {
   themeColor: [
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   applicationName: "merrittmason.com",
   authors: [{ name: site.name, url: SITE_URL }],
   creator: site.name,
-  keywords: ["Merritt Mason", "software developer", "product engineer", "Charlotte NC", "AVERASE", "Coretek 360"],
+  keywords: ["Merritt Mason", "software developer", "product engineer", "Charlotte NC", "AVERASE"],
   alternates: { canonical: "/" },
   openGraph: {
     type: "profile",
@@ -84,7 +84,7 @@ const jsonLd = {
       email: `mailto:${site.email}`,
       jobTitle: site.role,
       description: SEO_DESCRIPTION,
-      worksFor: { "@type": "Organization", name: "Coretek 360", url: "https://coretek360.com" },
+      worksFor: { "@type": "Organization", name: "MAESON Technologies", url: "https://averase.com" },
       address: { "@type": "PostalAddress", addressLocality: "Charlotte", addressRegion: "NC", addressCountry: "US" },
       alumniOf: [
         { "@type": "CollegeOrUniversity", name: "The University of Alabama", url: "https://www.ua.edu/" },

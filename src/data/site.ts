@@ -11,11 +11,11 @@ export const site = {
   email: "contact@merrittmason.com",
   github: "https://github.com/merrittcmason",
   linkedin: "https://linkedin.com/in/merrittcmason",
-  bio: "Product engineer at Coretek 360 and founder of AVERASE, a NIST and R2 compliant data-wiping and inventory platform. I build the whole stack: products, internal tools, self-hosted AI, and the automation that ties them together.",
+  bio: "Product engineer and founder of AVERASE, a NIST and R2 compliant data-wiping and inventory platform. I build the whole stack: products, local-first AI, and the automation that ties them together.",
   mastheadWords: ["Build", "Ship", "Automate"],
 };
 
-export type CategoryKey = "products" | "ai" | "web" | "tools" | "software";
+export type CategoryKey = "products" | "ai" | "web" | "software";
 export type Tone = "duke" | "carolina" | "powder" | "ocean" | "midnight" | "blue";
 
 export type Category = {
@@ -29,7 +29,6 @@ export const categories: Category[] = [
   { key: "products", label: "Products", title: "Products", tone: "duke" },
   { key: "ai", label: "AI", title: "AI & LLMs", tone: "carolina" },
   { key: "web", label: "Web", title: "Websites", tone: "powder" },
-  { key: "tools", label: "Tools", title: "Internal Tools", tone: "ocean" },
   { key: "software", label: "Software", title: "Apps & Games", tone: "midnight" },
 ];
 
@@ -67,23 +66,6 @@ export const projects: Project[] = [
     link: "https://averase.com",
   },
   {
-    slug: "coretek360-com",
-    title: "coretek360.com",
-    subtitle: "Marketing site for an ITAD company",
-    code: "CTK",
-    category: "web",
-    language: "Next.js",
-    description:
-      "Built the public site for Coretek 360, an IT asset disposition company serving regulated industries across the US and 14+ countries. Solutions, industries, resources, quote and support flows.",
-    bullets: [
-      "Solutions, industries, and resources sections with quote and support entry points",
-      "Built on Next.js with optimized images",
-      "Positioned for healthcare, education, legal, and enterprise buyers",
-    ],
-    tech: ["Next.js", "React", "TypeScript"],
-    link: "https://coretek360.com",
-  },
-  {
     slug: "habitat-rowan",
     title: "habitatrowan.org",
     subtitle: "Nonprofit website",
@@ -95,85 +77,6 @@ export const projects: Project[] = [
     bullets: ["Nonprofit site built pro bono", "Donation, volunteer, and ReStore entry points", "Easy for staff to keep updated"],
     tech: ["Web", "CMS"],
     link: "https://habitatrowan.org",
-  },
-  {
-    slug: "llm-hosting",
-    title: "Self-hosted Vision & Multimodal LLMs",
-    subtitle: "Trained and hosted for Coretek 360",
-    code: "LLM",
-    category: "ai",
-    language: "Python",
-    description:
-      "Trained and self-hosted vision and multi-function language models for internal use at Coretek 360, so sensitive asset data never leaves the company.",
-    bullets: ["Vision models for hardware and asset recognition", "Multi-function LLMs serving internal workflows", "Hosted on company infrastructure, no third-party API exposure"],
-    tech: ["Python", "PyTorch", "Ollama", "Vision models", "LLMs"],
-  },
-  {
-    slug: "ai-automation",
-    title: "AI Automation & Workflows",
-    subtitle: "Agents and pipelines across the business",
-    code: "AUT",
-    category: "ai",
-    language: "Python",
-    description:
-      "AI-driven automation and workflows that connect the CRM, inventory, marketing, and operations at Coretek 360.",
-    bullets: ["Agent-driven workflows across departments", "Document and data extraction pipelines", "Marketing campaign automation"],
-    tech: ["Python", "AI Agents", "Automation", "APIs"],
-  },
-  {
-    slug: "shared-workspace",
-    title: "Shared Workspace Environment",
-    subtitle: "Built on Cloudflare OS",
-    code: "WKS",
-    category: "tools",
-    language: "Cloudflare",
-    description: "A shared workspace environment for the Coretek 360 team, built on Cloudflare OS: common tooling, access, and resources in one managed place at the edge.",
-    bullets: ["Cloudflare OS workspaces and gadgets for the team", "Centralized tooling and access on Cloudflare's edge", "No servers to manage"],
-    tech: ["Cloudflare OS", "Cloudflare Workers", "Edge"],
-  },
-  {
-    slug: "coretek-crm",
-    title: "Coretek 360 CRM",
-    subtitle: "Custom CRM built in-house",
-    code: "CRM",
-    category: "tools",
-    language: "Rails",
-    description: "A CRM built from scratch for Coretek 360's sales and operations, replacing off-the-shelf tools with something fitted to ITAD workflows.",
-    bullets: ["Leads, accounts, and pipeline tailored to ITAD", "Tied into marketing and automation", "Email signature and tracking built in"],
-    tech: ["Ruby on Rails", "PostgreSQL", "APIs"],
-  },
-  {
-    slug: "badge-service",
-    title: "ID Badge Generation Service",
-    subtitle: "Badges on demand",
-    code: "BDG",
-    category: "tools",
-    language: "Rails",
-    description: "A service that generates employee ID badges for Coretek 360 from directory data, print-ready.",
-    bullets: ["Generates print-ready badges from employee records", "Consistent branding and layout", "Self-serve for HR and operations"],
-    tech: ["Ruby on Rails", "PDF generation"],
-  },
-  {
-    slug: "email-signature",
-    title: "Email Signatures & Tracking",
-    subtitle: "Custom signatures with open tracking",
-    code: "SIG",
-    category: "tools",
-    language: "Rails",
-    description: "Custom branded email signatures for the whole company, with tracking so sales knows what gets opened.",
-    bullets: ["Centrally managed, branded signatures", "Open and link tracking", "Feeds into the CRM"],
-    tech: ["HTML Email", "Tracking", "Ruby on Rails"],
-  },
-  {
-    slug: "marketing-campaign",
-    title: "Marketing Campaigns",
-    subtitle: "Campaigns for Coretek 360",
-    code: "MKT",
-    category: "products",
-    language: "Marketing",
-    description: "Planned and ran marketing campaigns for Coretek 360, with AI-assisted content and automated follow-up tied into the CRM.",
-    bullets: ["Campaign strategy and execution", "AI-assisted content production", "Automated follow-up through the CRM"],
-    tech: ["Email", "Content", "Automation", "Analytics"],
   },
   {
     slug: "meeting-pair-ai",
@@ -287,7 +190,7 @@ export const chapters = [
     page: "03",
     points: ["Skills", "Experience", "Education", "Interests"],
   },
-  { id: "work", title: "SELECTED WORK", sub: "What I've built", page: "04", points: ["AVERASE", "Coretek 360", "AI & LLMs", "Internal tools"] },
+  { id: "work", title: "SELECTED WORK", sub: "What I've built", page: "04", points: ["AVERASE", "AI & LLMs", "Websites", "Apps & games"] },
   { id: "process", title: "HOW I BUILD", sub: "Scope to ship", page: "05", points: ["Scope", "Design", "Build", "Ship"] },
   { id: "credentials", title: "CREDENTIALS", sub: "Degrees and certs", page: "06", points: ["Education", "CompTIA", "CAD"] },
   { id: "contact", title: "GET IN TOUCH", sub: "Say hello", page: "07", points: ["Email", "GitHub", "LinkedIn"] },
@@ -297,24 +200,22 @@ export const aboutTags = [
   {
     tone: "sky" as const,
     label: "Product engineer",
-    points: ["Product engineer at Coretek 360", "Founder of AVERASE, a Rails data-wiping platform", "Built coretek360.com and habitatrowan.org"],
+    points: ["Founder of AVERASE, a Rails data-wiping platform", "Full stack: Rails, Next.js, Swift, Rust", "Built habitatrowan.org pro bono"],
   },
   {
     tone: "blue" as const,
     label: "AI & automation",
-    points: ["Trained and self-hosted vision and multimodal LLMs", "AI automation and workflows across the business", "Local-first: Whisper, Ollama, agents"],
+    points: ["Local-first AI: Whisper, Ollama, agents", "Meeting Pair AI and Smart Bus", "Automation and web scraping"],
   },
   {
     tone: "sky" as const,
-    label: "Internal tools & IT",
-    points: ["Custom CRM, ID badge service, email signatures with tracking", "Shared workspace environment on Cloudflare OS", "CS + IT student, CompTIA A+ certified"],
+    label: "IT & security",
+    points: ["CS + IT student, CompTIA A+ certified", "Network security and system hardening", "Hardware assembly and system administration"],
   },
 ];
 
 // TODO: fill in real dates from linkedin.com/in/merrittcmason.
 export const experience = [
-  { dates: "Intern", role: "Technical Intern", org: "Coretek 360", place: "Concord, NC" },
-  { dates: "Now", role: "Product Engineer", org: "Coretek 360", place: "Concord, NC" },
   { dates: "Founder", role: "AVERASE", org: "MAESON Technologies", place: "NC" },
 ];
 

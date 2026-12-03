@@ -6,7 +6,7 @@ import Sheet from "./Sheet";
 import { cycle, fill, tab, toneInk, toneVar, type ToneName } from "@/lib/tones";
 import Linkify from "./Linkify";
 
-const filterTone: Record<string, ToneName> = { all: "cobalt", products: "duke", ai: "carolina", web: "powder", tools: "cyan", software: "midnight" };
+const filterTone: Record<string, ToneName> = { all: "cobalt", products: "duke", ai: "carolina", web: "powder", software: "midnight" };
 
 function Thumb({ p }: { p: Project }) {
   return (

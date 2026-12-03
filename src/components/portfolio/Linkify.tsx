@@ -1,13 +1,12 @@
 import { Fragment, type ReactNode } from "react";
 
 const TARGETS: { re: RegExp; href: string }[] = [
-  { re: /coretek 360/i, href: "https://www.coretek360.com/" },
   { re: /(?<![.\w])averase(?![.\w])/i, href: "https://averase.com/" },
 ];
 
-const SPLIT = /(coretek 360|(?<![.\w])averase(?![.\w]))/gi;
+const SPLIT = /((?<![.\w])averase(?![.\w]))/gi;
 
-/** Wraps mentions of Coretek 360 and AVERASE in a plain blue-underlined link. Text color is inherited. */
+/** Wraps mentions of AVERASE in a plain blue-underlined link. Text color is inherited. */
 export default function Linkify({ text }: { text: string }): ReactNode {
   const parts = text.split(SPLIT);
   if (parts.length === 1) return text;
